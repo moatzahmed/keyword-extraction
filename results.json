@@ -1,0 +1,486 @@
+{
+  "documents": [
+    {
+      "index": 0,
+      "title": "Artificial Intelligence in Healthcare",
+      "tfidf_keywords": [
+        {
+          "keyword": "clinical",
+          "score": 0.14278842315012835
+        },
+        {
+          "keyword": "patient",
+          "score": 0.14278842315012835
+        },
+        {
+          "keyword": "ai",
+          "score": 0.11520080072850192
+        },
+        {
+          "keyword": "data",
+          "score": 0.09562707111881738
+        },
+        {
+          "keyword": "healthcare",
+          "score": 0.09519228210008557
+        },
+        {
+          "keyword": "health",
+          "score": 0.09519228210008557
+        },
+        {
+          "keyword": "analyze",
+          "score": 0.09519228210008557
+        },
+        {
+          "keyword": "records",
+          "score": 0.09519228210008557
+        },
+        {
+          "keyword": "models",
+          "score": 0.07680053381900127
+        },
+        {
+          "keyword": "artificial intelligence",
+          "score": 0.06375138074587826
+        }
+      ],
+      "embedding_keywords": [
+        {
+          "keyword": "healthcare ai startups",
+          "score": 0.6370627880096436
+        },
+        {
+          "keyword": "predictive analytics tools",
+          "score": 0.40751913189888
+        },
+        {
+          "keyword": "radiologist deep-learning",
+          "score": 0.4014114737510681
+        },
+        {
+          "keyword": "promising therapeutic compounds",
+          "score": 0.18250316381454468
+        },
+        {
+          "keyword": "procedure personalized",
+          "score": 0.364119291305542
+        },
+        {
+          "keyword": "clinical trial predictive",
+          "score": 0.3956182599067688
+        },
+        {
+          "keyword": "accelerating identification promising",
+          "score": 0.31851726770401
+        },
+        {
+          "keyword": "ai-powered drug discovery platforms",
+          "score": 0.5801643133163452
+        },
+        {
+          "keyword": "privacy algorithmic bias",
+          "score": 0.24853023886680603
+        },
+        {
+          "keyword": "robotic surgery systems",
+          "score": 0.31156986951828003
+        }
+      ],
+      "metrics": {
+        "tfidf_coverage": 1.0,
+        "tfidf_diversity": 1.0,
+        "embedding_coverage": 0.7857142857142857,
+        "embedding_diversity": 0.9310344827586207,
+        "overlap": 0.0
+      }
+    },
+    {
+      "index": 1,
+      "title": "Climate Change and Renewable Energy",
+      "tfidf_keywords": [
+        {
+          "keyword": "energy",
+          "score": 0.17273961124390605
+        },
+        {
+          "keyword": "renewable",
+          "score": 0.12955470843292954
+        },
+        {
+          "keyword": "solar",
+          "score": 0.12955470843292954
+        },
+        {
+          "keyword": "wind",
+          "score": 0.12955470843292954
+        },
+        {
+          "keyword": "power",
+          "score": 0.12955470843292954
+        },
+        {
+          "keyword": "global",
+          "score": 0.1045239230209096
+        },
+        {
+          "keyword": "technology",
+          "score": 0.08676429813968617
+        },
+        {
+          "keyword": "degrees celsius",
+          "score": 0.08636980562195302
+        },
+        {
+          "keyword": "hydrogen",
+          "score": 0.08636980562195302
+        },
+        {
+          "keyword": "world",
+          "score": 0.08636980562195302
+        }
+      ],
+      "embedding_keywords": [
+        {
+          "keyword": "renewable energy",
+          "score": 0.6416276097297668
+        },
+        {
+          "keyword": "charging infrastructure hydrogen",
+          "score": 0.5449095964431763
+        },
+        {
+          "keyword": "atmosphere global temperature",
+          "score": 0.24204760789871216
+        },
+        {
+          "keyword": "battery storage technology",
+          "score": 0.4581799805164337
+        },
+        {
+          "keyword": "carbon pricing mechanisms",
+          "score": 0.46637824177742004
+        },
+        {
+          "keyword": "automaker invest billion",
+          "score": 0.2874326705932617
+        },
+        {
+          "keyword": "electric vehicle",
+          "score": 0.41940027475357056
+        },
+        {
+          "keyword": "fuel release greenhouse",
+          "score": 0.40538299083709717
+        },
+        {
+          "keyword": "hydroelectric generation offer",
+          "score": 0.5384224057197571
+        },
+        {
+          "keyword": "supply solar photovoltaic",
+          "score": 0.48974621295928955
+        }
+      ],
+      "metrics": {
+        "tfidf_coverage": 1.0,
+        "tfidf_diversity": 1.0,
+        "embedding_coverage": 0.7142857142857143,
+        "embedding_diversity": 1.0,
+        "overlap": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "title": "Space Exploration and Mars Missions",
+      "tfidf_keywords": [
+        {
+          "keyword": "mars",
+          "score": 0.25643104437512493
+        },
+        {
+          "keyword": "missions",
+          "score": 0.17095402958341663
+        },
+        {
+          "keyword": "space",
+          "score": 0.17095402958341663
+        },
+        {
+          "keyword": "exploration",
+          "score": 0.12821552218756246
+        },
+        {
+          "keyword": "rocket",
+          "score": 0.08547701479170831
+        },
+        {
+          "keyword": "program",
+          "score": 0.08547701479170831
+        },
+        {
+          "keyword": "martian",
+          "score": 0.08547701479170831
+        },
+        {
+          "keyword": "water",
+          "score": 0.08547701479170831
+        },
+        {
+          "keyword": "months",
+          "score": 0.08547701479170831
+        },
+        {
+          "keyword": "lunar",
+          "score": 0.08547701479170831
+        }
+      ],
+      "embedding_keywords": [
+        {
+          "keyword": "robotic mars exploration missions",
+          "score": 0.626036524772644
+        },
+        {
+          "keyword": "artemis program aims",
+          "score": 0.39603447914123535
+        },
+        {
+          "keyword": "long-duration spaceflight water",
+          "score": 0.4430127739906311
+        },
+        {
+          "keyword": "developed starship rocket",
+          "score": 0.4073525071144104
+        },
+        {
+          "keyword": "lunar surface establish",
+          "score": 0.36163610219955444
+        },
+        {
+          "keyword": "microbial life planet",
+          "score": 0.33070284128189087
+        },
+        {
+          "keyword": "china national space",
+          "score": 0.3068351447582245
+        },
+        {
+          "keyword": "nuclear thermal",
+          "score": 0.16361859440803528
+        },
+        {
+          "keyword": "future colonist development",
+          "score": 0.19811120629310608
+        },
+        {
+          "keyword": "system in-situ resource",
+          "score": 0.210218146443367
+        }
+      ],
+      "metrics": {
+        "tfidf_coverage": 1.0,
+        "tfidf_diversity": 1.0,
+        "embedding_coverage": 0.8333333333333334,
+        "embedding_diversity": 1.0,
+        "overlap": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "title": "Cybersecurity and Data Privacy",
+      "tfidf_keywords": [
+        {
+          "keyword": "organizations",
+          "score": 0.1314614967664859
+        },
+        {
+          "keyword": "data",
+          "score": 0.08804129650943364
+        },
+        {
+          "keyword": "attacks",
+          "score": 0.08764099784432394
+        },
+        {
+          "keyword": "cybersecurity",
+          "score": 0.08764099784432394
+        },
+        {
+          "keyword": "cyber",
+          "score": 0.08764099784432394
+        },
+        {
+          "keyword": "threat",
+          "score": 0.08764099784432394
+        },
+        {
+          "keyword": "attack",
+          "score": 0.08764099784432394
+        },
+        {
+          "keyword": "network",
+          "score": 0.08764099784432394
+        },
+        {
+          "keyword": "phishing",
+          "score": 0.08764099784432394
+        },
+        {
+          "keyword": "response",
+          "score": 0.08764099784432394
+        }
+      ],
+      "embedding_keywords": [
+        {
+          "keyword": "cybersecurity",
+          "score": 0.6013506650924683
+        },
+        {
+          "keyword": "zero-day vulnerability widely",
+          "score": 0.4830074906349182
+        },
+        {
+          "keyword": "phishing campaign remain",
+          "score": 0.44103118777275085
+        },
+        {
+          "keyword": "zero-trust network",
+          "score": 0.4595508575439453
+        },
+        {
+          "keyword": "california consumer privacy act",
+          "score": 0.2812631130218506
+        },
+        {
+          "keyword": "escalate worldwide ransomware",
+          "score": 0.4532380700111389
+        },
+        {
+          "keyword": "general data protection",
+          "score": 0.4187271296977997
+        },
+        {
+          "keyword": "distributed nation-state hacking",
+          "score": 0.47996455430984497
+        },
+        {
+          "keyword": "offensively defensively machine-learning",
+          "score": 0.33159947395324707
+        },
+        {
+          "keyword": "common initial attack vector",
+          "score": 0.3556903898715973
+        }
+      ],
+      "metrics": {
+        "tfidf_coverage": 1.0,
+        "tfidf_diversity": 1.0,
+        "embedding_coverage": 0.7931034482758621,
+        "embedding_diversity": 1.0,
+        "overlap": 0.05263157894736842
+      }
+    },
+    {
+      "index": 4,
+      "title": "Blockchain and Decentralized Finance",
+      "tfidf_keywords": [
+        {
+          "keyword": "decentralized",
+          "score": 0.21330947342516474
+        },
+        {
+          "keyword": "blockchain",
+          "score": 0.17064757874013178
+        },
+        {
+          "keyword": "defi",
+          "score": 0.12798568405509883
+        },
+        {
+          "keyword": "protocols",
+          "score": 0.12798568405509883
+        },
+        {
+          "keyword": "enabling",
+          "score": 0.10325804403225662
+        },
+        {
+          "keyword": "financial",
+          "score": 0.08532378937006589
+        },
+        {
+          "keyword": "money",
+          "score": 0.08532378937006589
+        },
+        {
+          "keyword": "ecosystem",
+          "score": 0.08532378937006589
+        },
+        {
+          "keyword": "digital",
+          "score": 0.08532378937006589
+        },
+        {
+          "keyword": "marketplaces",
+          "score": 0.08532378937006589
+        }
+      ],
+      "embedding_keywords": [
+        {
+          "keyword": "cryptocurrency defi",
+          "score": 0.6425502300262451
+        },
+        {
+          "keyword": "banking non-fungible token",
+          "score": 0.5343749523162842
+        },
+        {
+          "keyword": "blockchains enabling faster",
+          "score": 0.4943487346172333
+        },
+        {
+          "keyword": "underlying infrastructure bitcoin",
+          "score": 0.6006000638008118
+        },
+        {
+          "keyword": "proof-of-stake consensus mechanisms",
+          "score": 0.5028736591339111
+        },
+        {
+          "keyword": "prevent money",
+          "score": 0.38832584023475647
+        },
+        {
+          "keyword": "blockchain-based marketplace layer-two",
+          "score": 0.49464988708496094
+        },
+        {
+          "keyword": "digital currency piloted",
+          "score": 0.5593924522399902
+        },
+        {
+          "keyword": "decentralized finance commonly",
+          "score": 0.5221433639526367
+        },
+        {
+          "keyword": "blockchain technology evolved",
+          "score": 0.4772246479988098
+        }
+      ],
+      "metrics": {
+        "tfidf_coverage": 0.9,
+        "tfidf_diversity": 1.0,
+        "embedding_coverage": 0.75,
+        "embedding_diversity": 1.0,
+        "overlap": 0.0
+      }
+    }
+  ],
+  "averages": {
+    "tfidf_coverage": 0.98,
+    "tfidf_diversity": 1.0,
+    "embedding_coverage": 0.7753,
+    "embedding_diversity": 0.9862,
+    "overlap": 0.0105
+  }
+}

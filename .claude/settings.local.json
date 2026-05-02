@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(C:/Users/mahmo/PyCharmMiscProject/keyword_extraction/.venv/Scripts/pip install *)",
+      "Bash(C:/Users/mahmo/PyCharmMiscProject/keyword_extraction/.venv/Scripts/python *)",
+      "Bash(.venv/Scripts/python main.py)"
+    ]
+  }
+}
